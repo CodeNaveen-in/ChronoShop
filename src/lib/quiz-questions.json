@@ -1,0 +1,499 @@
+
+[
+  {
+    "id": "q001",
+    "category": "Watches",
+    "question": "What is a 'tourbillon' in a mechanical watch?",
+    "options": [
+      "A type of alarm function.",
+      "A rotating cage that houses the escapement and balance wheel to counter the effects of gravity.",
+      "A device for measuring short time intervals.",
+      "The mainspring of the watch."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A tourbillon is a high-complication mechanism designed to improve accuracy by mounting the balance wheel and escapement in a rotating cage, averaging out positional errors caused by gravity."
+  },
+  {
+    "id": "q002",
+    "category": "Companies",
+    "question": "Which watch brand is famous for its 'Royal Oak' model, designed by Gérald Genta?",
+    "options": [
+      "Patek Philippe",
+      "Vacheron Constantin",
+      "Audemars Piguet",
+      "Rolex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Audemars Piguet introduced the Royal Oak in 1972. It was a revolutionary luxury sports watch in stainless steel, designed by the legendary Gérald Genta."
+  },
+  {
+    "id": "q003",
+    "category": "Watches",
+    "question": "What does the term 'chronograph' refer to?",
+    "options": [
+      "A watch that displays multiple time zones.",
+      "A watch with a stopwatch function.",
+      "A highly accurate watch certified by an official body.",
+      "A watch with a perpetual calendar."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A chronograph is a watch that includes a stopwatch function, allowing the wearer to measure elapsed time independently of the main timekeeping function."
+  },
+  {
+    "id": "q004",
+    "category": "Companies",
+    "question": "The 'Moonwatch,' famously worn by astronauts on the Apollo missions, is a model from which brand?",
+    "options": [
+      "Breitling",
+      "Omega",
+      "TAG Heuer",
+      "Zenith"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Omega Speedmaster Professional is known as the 'Moonwatch' because it was the first watch worn on the moon during the Apollo 11 mission in 1969."
+  },
+  {
+    "id": "q005",
+    "category": "Watches",
+    "question": "What is a 'GMT' complication used for?",
+    "options": [
+      "Measuring speed over a fixed distance.",
+      "Showing the phases of the moon.",
+      "Tracking a second time zone.",
+      "Winding the watch automatically."
+    ],
+    "correctAnswer": 2,
+    "explanation": "A GMT complication allows the watch to display a second time zone, typically using an additional hour hand that makes one full rotation every 24 hours."
+  },
+  {
+    "id": "q006",
+    "category": "Companies",
+    "question": "Which Japanese company is known for its Spring Drive movement, which combines mechanical and quartz technologies?",
+    "options": [
+      "Citizen",
+      "Casio",
+      "Orient",
+      "Grand Seiko"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Grand Seiko, a high-end brand from Seiko, developed the innovative Spring Drive movement, which uses a mainspring for power but a quartz crystal for regulation, resulting in a smooth-sweeping seconds hand and high accuracy."
+  },
+  {
+    "id": "q007",
+    "category": "Watches",
+    "question": "In watchmaking, what is a 'movement' or 'caliber'?",
+    "options": [
+      "The watch case and crystal.",
+      "The strap or bracelet.",
+      "The internal mechanism that powers the watch and keeps time.",
+      "The dial and hands."
+    ],
+    "correctAnswer": 2,
+    "explanation": "The movement, also known as the caliber, is the engine of the watch. It encompasses all the parts that make the watch function, whether it's mechanical or quartz."
+  },
+  {
+    "id": "q008",
+    "category": "Companies",
+    "question": "Patek Philippe, Audemars Piguet, and Vacheron Constantin are often referred to as what?",
+    "options": [
+      "The 'Big Three' of German watchmaking.",
+      "The 'Japanese Giants.'",
+      "The 'Holy Trinity' of Swiss watchmaking.",
+      "The 'Microbrand Masters.'"
+    ],
+    "correctAnswer": 2,
+    "explanation": "These three prestigious and historic Swiss brands are widely regarded as the 'Holy Trinity' of watchmaking due to their exceptional craftsmanship, heritage, and influence."
+  },
+  {
+    "id": "q009",
+    "category": "Watches",
+    "question": "What material is typically used for the crystal in high-end watches due to its scratch resistance?",
+    "options": [
+      "Plexiglass",
+      "Mineral Glass",
+      "Sapphire Crystal",
+      "Hardlex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sapphire crystal, a synthetic material, is extremely hard (ranking 9 on the Mohs scale) and is the standard for scratch resistance in luxury watches."
+  },
+  {
+    "id": "q010",
+    "category": "Companies",
+    "question": "The 'Reverso,' a watch with a swiveling case, is an iconic model from which brand?",
+    "options": [
+      "Cartier",
+      "Jaeger-LeCoultre",
+      "IWC",
+      "Piaget"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jaeger-LeCoultre created the Reverso in the 1930s for polo players who wanted to protect their watch crystals during matches. The case can be flipped over."
+  },
+  {
+    "id": "q011",
+    "category": "Watches",
+    "question": "A 'perpetual calendar' complication automatically adjusts for what?",
+    "options": [
+      "Daylight Saving Time.",
+      "The different lengths of the months, including leap years.",
+      "The time in different countries.",
+      "The power reserve of the watch."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A perpetual calendar is a highly complex mechanism that correctly displays the date, day, month, and year, and automatically accounts for the varying lengths of months and leap years."
+  },
+  {
+    "id": "q012",
+    "category": "Companies",
+    "question": "Which company is considered the inventor of the first modern wristwatch?",
+    "options": [
+      "Omega",
+      "Rolex",
+      "Cartier",
+      "Breguet"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Louis Cartier created the 'Santos' watch in 1904 for his aviator friend Alberto Santos-Dumont, who needed a way to check the time while flying. While pocket watches were adapted for the wrist earlier, the Santos is widely regarded as the first purpose-built men's wristwatch."
+  },
+  {
+    "id": "q013",
+    "category": "Watches",
+    "question": "What does 'water resistance' of 100 meters (10 ATM) generally signify for practical use?",
+    "options": [
+      "It can be used for deep-sea scuba diving.",
+      "It is only safe from splashes.",
+      "It is suitable for swimming and snorkeling, but not scuba diving.",
+      "It must be kept away from water at all times."
+    ],
+    "correctAnswer": 2,
+    "explanation": "A rating of 100m (10 ATM) means the watch can withstand the pressure equivalent to 100 meters of static water. It is generally considered safe for recreational swimming and snorkeling."
+  },
+  {
+    "id": "q014",
+    "category": "Companies",
+    "question": "Hans Wilsdorf founded which two major watch brands?",
+    "options": [
+      "Omega and Tissot",
+      "Patek Philippe and Vacheron Constantin",
+      "Rolex and Tudor",
+      "Seiko and Grand Seiko"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hans Wilsdorf founded Rolex in 1905 and later founded Tudor in 1926 as a more affordable alternative that still offered Rolex-level reliability and quality."
+  },
+  {
+    "id": "q015",
+    "category": "Watches",
+    "question": "The 'Bauhaus' design philosophy, emphasizing minimalism and function, is most associated with which watch brand?",
+    "options": [
+      "Panerai",
+      "Nomos Glashütte",
+      "Richard Mille",
+      "Hublot"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nomos Glashütte, a German brand, is famous for its clean, minimalist, and highly functional designs that are heavily influenced by the Bauhaus school of design."
+  },
+  {
+    "id": "q016",
+    "category": "Companies",
+    "question": "Which brand is famous for its 'unbreakable' G-Shock watches?",
+    "options": [
+      "Seiko",
+      "Timex",
+      "Citizen",
+      "Casio"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Casio introduced the G-Shock in 1983 with the goal of creating a watch that would not break, even if dropped. It has since become a cultural icon known for its extreme durability."
+  },
+  {
+    "id": "q017",
+    "category": "Watches",
+    "question": "What is the function of a 'ratchet' bezel, commonly found on dive watches?",
+    "options": [
+      "To track a second time zone.",
+      "To be used as a slide rule for calculations.",
+      "To prevent accidental rotation in the wrong direction when timing dives.",
+      "To change the date on the watch."
+    ],
+    "correctAnswer": 2,
+    "explanation": "A unidirectional, or ratchet, bezel on a dive watch is a safety feature. It only rotates in one direction (counter-clockwise) so that if it's knocked, it will only ever show that more time has passed, giving the diver a conservative estimate of their remaining air."
+  },
+  {
+    "id": "q018",
+    "category": "Companies",
+    "question": "The Italian brand Panerai originally supplied watches to which group?",
+    "options": [
+      "Italian Air Force Pilots",
+      "Ferrari Racing Team",
+      "Italian Navy Frogmen",
+      "The Vatican Guard"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Panerai has a rich history of producing robust and highly legible dive watches and instruments for the commandos of the Italian Royal Navy during the mid-20th century."
+  },
+  {
+    "id": "q019",
+    "category": "Watches",
+    "question": "What does 'Côtes de Genève' refer to in watchmaking?",
+    "options": [
+      "A type of leather strap.",
+      "A certification for accuracy.",
+      "A decorative finish of parallel stripes applied to watch movements.",
+      "A style of watch hands."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Côtes de Genève, or Geneva Stripes, are a form of decoration in high-end watchmaking consisting of parallel waves or stripes finely engraved on the movement's bridges and rotor."
+  },
+  {
+    "id": "q020",
+    "category": "Companies",
+    "question": "Which company created the El Primero, one of the first automatic chronograph movements, in 1969?",
+    "options": [
+      "Heuer",
+      "Zenith",
+      "Breitling",
+      "Seiko"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In 1969, Zenith introduced the 'El Primero' (meaning 'the first' in Spanish), a groundbreaking high-frequency, fully integrated automatic chronograph movement. It remains an icon of watchmaking."
+  },
+  {
+    "id": "q021",
+    "category": "Watches",
+    "question": "A watch's 'power reserve' indicates...",
+    "options": [
+      "How much water pressure it can resist.",
+      "How long the watch will run when fully wound before it stops.",
+      "The battery life of a quartz watch.",
+      "How many times it can be wound."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The power reserve is the duration a mechanical watch will continue to run after being fully wound. It's typically measured in hours."
+  },
+  {
+    "id": "q022",
+    "category": "Companies",
+    "question": "Which brand is known for its pilot watches and close ties to aviation, including the 'Navitimer' model?",
+    "options": [
+      "IWC",
+      "Breitling",
+      "Sinn",
+      "Bell & Ross"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Breitling has a long-standing reputation as a supplier of aviation timepieces. The Navitimer, with its iconic circular slide rule, has been a favorite of pilots since the 1950s."
+  },
+  {
+    "id": "q023",
+    "category": "Watches",
+    "question": "What is an 'exhibition case back'?",
+    "options": [
+      "A case back used for display models in stores.",
+      "A case back made of a precious metal.",
+      "A solid case back with detailed engravings.",
+      "A transparent case back, usually made of sapphire crystal, that reveals the movement."
+    ],
+    "correctAnswer": 3,
+    "explanation": "An exhibition or display case back allows the owner to admire the intricate mechanics and decoration of the watch's movement without opening the case."
+  },
+  {
+    "id": "q024",
+    "category": "Companies",
+    "question": "The 'Tank' watch, with its rectangular design inspired by military tanks, is an iconic creation of which brand?",
+    "options": [
+      "Cartier",
+      "Jaeger-LeCoultre",
+      "Longines",
+      "Patek Philippe"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Louis Cartier designed the Tank watch in 1917, with its distinctive 'brancards' (vertical bars) inspired by the top-down view of a Renault tank from World War I."
+  },
+  {
+    "id": "q025",
+    "category": "Watches",
+    "question": "What are 'Breguet' hands?",
+    "options": [
+      "Hands filled with luminous material.",
+      "A style of watch hands with a circle near the tip, often called 'pomme' hands.",
+      "Broad, sword-shaped hands.",
+      "Thin, stick-like hands."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Breguet hands, or pomme hands, are a classic and elegant style of watch hands featuring a distinctive hollow circle or 'apple' just before the tip. They were designed by Abraham-Louis Breguet."
+  },
+  {
+    "id": "q026",
+    "category": "Companies",
+    "question": "Which brand is based in Glashütte, Germany, and is known for high-end watchmaking and models like the 'Lange 1'?",
+    "options": [
+      "Stowa",
+      "Junghans",
+      "A. Lange & Söhne",
+      "Sinn"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A. Lange & Söhne is a prestigious German watch manufacturer, revived in 1990 after the reunification of Germany. The Lange 1, with its asymmetric dial, is its signature model."
+  },
+  {
+    "id": "q027",
+    "category": "Watches",
+    "question": "What is the 'mainspring' of a mechanical watch?",
+    "options": [
+      "The part that regulates timekeeping.",
+      "A coiled spring that stores energy to power the watch.",
+      "The gear that moves the hands.",
+      "The small spring inside the balance wheel."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The mainspring is a spiral torsion spring that is wound up (either manually or by an automatic rotor) and then slowly unwinds to provide the energy needed to run the watch."
+  },
+  {
+    "id": "q028",
+    "category": "Companies",
+    "question": "Which brand, known for its affordable and reliable watches, has a name that means 'Precision Instruments' in Japanese?",
+    "options": [
+      "Casio",
+      "Citizen",
+      "Seiko",
+      "Orient"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The name 'Seiko' is derived from 'Seikosha,' which translates to 'House of Exquisite Workmanship' or 'Precision Instruments Factory'. The brand has a long history of innovation and quality."
+  },
+  {
+    "id": "q029",
+    "category": "Watches",
+    "question": "A 'fluted' bezel is a signature design element of which watch brand?",
+    "options": [
+      "Omega",
+      "Rolex",
+      "TAG Heuer",
+      "Tudor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The fluted bezel, with its distinctive alternating grooves, is a hallmark of many classic Rolex models, such as the Datejust and the Day-Date. It was originally functional, used to screw the bezel onto the case."
+  },
+  {
+    "id": "q030",
+    "category": "Companies",
+    "question": "Which American brand is famous for its 'Indiglo' backlight technology and affordable, accessible watches like the 'Weekender'?",
+    "options": [
+      "Bulova",
+      "Hamilton",
+      "Timex",
+      "Shinola"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Timex is a historic American brand known for mass-producing reliable and affordable watches. Its Indiglo night-light, introduced in 1992, became a defining feature."
+  },
+  {
+    "id": "q031",
+    "category": "Watches",
+    "question": "What is a 'Tachymeter' scale on a bezel or dial used to measure?",
+    "options": [
+      "Depth",
+      "Heart Rate",
+      "Distance",
+      "Speed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A tachymeter scale allows the user to compute a speed based on travel time over a fixed distance. When used with the chronograph, you can measure units per hour, such as miles per hour."
+  },
+  {
+    "id": "q032",
+    "category": "Companies",
+    "question": "Which independent watchmaker is known for futuristic 'Horological Machines' and radical designs?",
+    "options": [
+      "F.P. Journe",
+      "Urwerk",
+      "MB&F",
+      "Richard Mille"
+    ],
+    "correctAnswer": 2,
+    "explanation": "MB&F (Maximilian Büsser and Friends) is a high-end, avant-garde brand that creates 'Horological Machines' rather than watches, collaborating with different artists and watchmakers for each piece."
+  },
+  {
+    "id": "q033",
+    "category": "Watches",
+    "question": "The term 'in-house movement' means the movement was...",
+    "options": [
+      "Assembled in Switzerland.",
+      "Designed and manufactured by the watch brand itself.",
+      "Sourced from a third-party specialist like ETA or Sellita.",
+      "A quartz movement."
+    ],
+    "correctAnswer": 1,
+    "explanation": "An 'in-house' movement is one that is designed, manufactured, and assembled by the same brand that sells the watch, which is often a sign of a brand's technical prowess and commitment to watchmaking."
+  },
+  {
+    "id": "q034",
+    "category": "Companies",
+    "question": "Which brand is famous for pioneering the use of new materials like Hublonium, King Gold, and creating the 'Art of Fusion' concept?",
+    "options": [
+      "Rado",
+      "Richard Mille",
+      "Hublot",
+      "Ulysse Nardin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hublot is known for its 'Art of Fusion' philosophy, combining traditional watchmaking with unconventional materials like ceramic, carbon fiber, and proprietary alloys like King Gold."
+  },
+  {
+    "id": "q035",
+    "category": "Watches",
+    "question": "What is the 'escapement' in a mechanical watch?",
+    "options": [
+      "The rotor that winds the watch.",
+      "The mechanism that transfers energy to the balance wheel in regulated, periodic impulses.",
+      "The calendar mechanism.",
+      "The set of gears that turn the hands."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The escapement is the 'heart' of the mechanical watch. It provides impulses to the balance wheel to keep it oscillating and releases the gears of the watch to move forward by a fixed amount with each swing, which is what produces the 'ticking' sound."
+  },
+  {
+    "id": "q036",
+    "category": "Companies",
+    "question": "Which brand's watches are exclusively made in platinum or gold, with the famous motto 'You never actually own [it]. You merely look after it for the next generation'?",
+    "options": [
+      "A. Lange & Söhne",
+      "Patek Philippe",
+      "Vacheron Constantin",
+      "Breguet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Patek Philippe is renowned for its prestigious, high-end watches and its famous advertising slogan that emphasizes the timeless, heirloom quality of its creations."
+  },
+  {
+    "id": "q037",
+    "category": "Watches",
+    "question": "A 'minute repeater' complication does what?",
+    "options": [
+      "Repeats the alarm every minute.",
+      "Chimes the time down to the minute when a slide is activated.",
+      "Moves the minute hand in one-minute increments.",
+      "A very accurate minute hand."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A minute repeater is a high complication that audibly chimes the time. It uses different tones for hours, quarter-hours, and minutes, allowing the time to be known in the dark."
+  },
+  {
+    "id": "q210",
+    "category": "Companies",
+    "question": "What is the 'Poinçon de Genève' or 'Geneva Seal'?",
+    "options": [
+      "A brand of watch.",
+      "A certification of the highest quality for watch movements made and assembled in the Canton of Geneva.",
+      "A famous watchmaking school.",
+      "A type of engraving."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Geneva Seal is a prestigious certification of quality and origin for watch movements. It guarantees that the movement was made in the City or Canton of Geneva and adheres to very strict standards of craftsmanship and finishing."
+  }
+]
+    
+    

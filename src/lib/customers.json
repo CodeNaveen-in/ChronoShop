@@ -1,0 +1,145 @@
+
+[
+    {
+        "id": "cust001",
+        "name": "Evelyn Reed",
+        "persona": "A sharp-witted history professor who values heritage and stories. She's looking for a watch with a past.",
+        "preferredStyle": "Dress",
+        "imageId": "client001"
+    },
+    {
+        "id": "cust002",
+        "name": "Marcus Thorne",
+        "persona": "A thrill-seeking adventurer and deep-sea diver. He needs a robust and reliable tool watch that can handle extreme pressure.",
+        "preferredStyle": "Dive",
+        "imageId": "client002"
+    },
+    {
+        "id": "cust003",
+        "name": "Chloe Devereux",
+        "persona": "A minimalist architect with an eye for clean lines and Bauhaus design. Functionality and form are equally important to her.",
+        "preferredStyle": "Dress",
+        "imageId": "client003"
+    },
+    {
+        "id": "cust004",
+        "name": "Liam 'Sully' Sullivan",
+        "persona": "A private pilot who loves the romance of aviation's golden age. He's a fan of complex dials and historical significance.",
+        "preferredStyle": "Pilot",
+        "imageId": "client004"
+    },
+    {
+        "id": "cust005",
+        "name": "Javier Morales",
+        "persona": "A vintage car enthusiast and amateur racer. He's drawn to the speed, precision, and legacy of motorsports.",
+        "preferredStyle": "Chronograph",
+        "imageId": "client005"
+    },
+    {
+        "id": "cust006",
+        "name": "Isabelle Laurent",
+        "persona": "A fashion editor with impeccable taste. She sees watches as jewelry and is looking for an iconic, statement piece.",
+        "preferredStyle": "Dress",
+        "imageId": "client006"
+    },
+    {
+        "id": "cust007",
+        "name": "Kenji Tanaka",
+        "persona": "A tech startup CEO who appreciates cutting-edge design and retro-futurism. He loves the 80s and 90s aesthetic.",
+        "preferredStyle": "Digital",
+        "imageId": "client007"
+    },
+    {
+        "id": "cust008",
+        "name": "Commander Hayes",
+        "persona": "A retired military officer who collects items with a story of service. He wants something rugged, legible, and unpretentious.",
+        "preferredStyle": "Field",
+        "imageId": "client008"
+    },
+    {
+        "id": "cust009",
+        "name": "Sofia Rossi",
+        "persona": "An art historian specializing in the Art Deco period. She's looking for a watch that is both a timepiece and a work of art.",
+        "preferredStyle": "Dress",
+        "imageId": "client009"
+    },
+    {
+        "id": "cust010",
+        "name": "Adrian Chen",
+        "persona": "A successful financier who wants to signal his success. He's looking for something prestigious, preferably in gold.",
+        "preferredStyle": "Dress",
+        "imageId": "client010"
+    },
+    {
+        "id": "cust011",
+        "name": "Dr. Aris Thorne",
+        "persona": "A meticulous surgeon who values precision above all else. He's fascinated by the mechanics and accuracy of movements.",
+        "preferredStyle": "Chronograph",
+        "imageId": "client011"
+    },
+    {
+        "id": "cust012",
+        "name": "Fiona Campbell",
+        "persona": "An outdoor survival instructor who needs a tough, no-nonsense watch that can be read at a glance in any condition.",
+        "preferredStyle": "Field",
+        "imageId": "client012"
+    },
+    {
+        "id": "cust013",
+        "name": "Leo Petrov",
+        "persona": "A young software developer who has a passion for science fiction and futuristic design.",
+        "preferredStyle": "Digital",
+        "imageId": "client013"
+    },
+    {
+        "id": "cust014",
+        "name": "Grace O'Malley",
+        "persona": "A marine biologist who spends half her year on a research vessel. Water resistance and durability are her top priorities.",
+        "preferredStyle": "Dive",
+        "imageId": "client014"
+    },
+    {
+        "id": "cust015",
+        "name": "Nadia Al-Jamil",
+        "persona": "A globetrotting journalist who needs to keep track of multiple time zones. A GMT function is a must-have.",
+        "preferredStyle": "Pilot",
+        "imageId": "client015"
+    },
+    {
+        "id": "cust016",
+        "name": "Henry 'Hank' Miller",
+        "persona": "A construction foreman who is notoriously hard on his belongings. He believes a watch is a tool, not a jewel.",
+        "preferredStyle": "Digital",
+        "imageId": "client016"
+    },
+    {
+        "id": "cust017",
+        "name": "Clara Evans",
+        "persona": "A classical musician who appreciates elegance, tradition, and quiet sophistication. She prefers leather straps to metal bracelets.",
+        "preferredStyle": "Dress",
+        "imageId": "client017"
+    },
+    {
+        "id": "cust018",
+        "name": "Rocco 'The Fin' Finelli",
+        "persona": "A card player with a flashy style. He wants something that catches the light and shows he's a winner.",
+        "preferredStyle": "Chronograph",
+        "imageId": "client018"
+    },
+    {
+        "id": "cust019",
+        "name": "Samira Khan",
+        "persona": "A hiking enthusiast and park ranger. She needs a simple, reliable, and tough-as-nails watch for the trail.",
+        "preferredStyle": "Field",
+        "imageId": "client019"
+    },
+    {
+        "id": "cust020",
+        "name": "Captain Eva Rostova",
+        "persona": "A commercial airline pilot who respects the classics of aviation horology. Legibility and a GMT hand are essential.",
+        "preferredStyle": "Pilot",
+        "imageId": "client020"
+    }
+]
+
+    
